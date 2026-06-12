@@ -1,6 +1,5 @@
-# 👋 Olá, eu sou Pedro Henrique
 
-## 💫 Sobre:
+# 💫 Sobre:
 
 🧑🏼‍💻 Me chamo Pedro Henrique
 🖥️ Sou um programador com foco em Back-End
